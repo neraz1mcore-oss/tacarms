@@ -1,0 +1,22 @@
+{
+ "item.tacarms.pistol": "P9 Pistol",
+ "item.tacarms.magnum": "Hawk Heavy Pistol",
+ "item.tacarms.rifle": "AK Rifle",
+ "item.tacarms.carbine": "C4 Carbine",
+ "item.tacarms.smg": "V9 SMG",
+ "item.tacarms.shotgun": "M12 Shotgun",
+ "item.tacarms.sniper": "North Sniper Rifle",
+ "item.tacarms.pistol_ammo": "Pistol Ammo",
+ "item.tacarms.rifle_ammo": "Rifle Ammo",
+ "item.tacarms.sniper_ammo": "Sniper Ammo",
+ "item.tacarms.shell": "Shotgun Shells",
+ "key.tacarms.fire": "Fire",
+ "key.tacarms.aim": "Aim",
+ "key.tacarms.reload": "Reload",
+ "key.tacarms.inspect": "Inspect weapon",
+ "key.tacarms.aimmode": "Aim: hold/toggle",
+ "key.categories.tacarms": "Tactical Arms",
+ "itemGroup.tacarms": "Tactical Arms",
+ "msg.tacarms.hold": "Aim: hold",
+ "msg.tacarms.toggle": "Aim: toggle"
+}

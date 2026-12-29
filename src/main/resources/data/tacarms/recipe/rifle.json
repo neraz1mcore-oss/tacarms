@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["III", "PIP"], "key": {"I": {"item": "minecraft:iron_ingot"}, "P": {"item": "minecraft:oak_planks"}}, "result": {"id": "tacarms:rifle", "count": 1}}

@@ -1,0 +1,22 @@
+{
+ "item.tacarms.pistol": "Пистолет P9",
+ "item.tacarms.magnum": "Тяжёлый пистолет «Ястреб»",
+ "item.tacarms.rifle": "Автомат AK",
+ "item.tacarms.carbine": "Штурмовой карабин C4",
+ "item.tacarms.smg": "Пистолет-пулемёт V9",
+ "item.tacarms.shotgun": "Помповый дробовик M12",
+ "item.tacarms.sniper": "Снайперская винтовка «Север»",
+ "item.tacarms.pistol_ammo": "Пистолетные патроны",
+ "item.tacarms.rifle_ammo": "Автоматные патроны",
+ "item.tacarms.sniper_ammo": "Снайперские патроны",
+ "item.tacarms.shell": "Дробовые патроны",
+ "key.tacarms.fire": "Огонь",
+ "key.tacarms.aim": "Прицеливание",
+ "key.tacarms.reload": "Перезарядка",
+ "key.tacarms.inspect": "Осмотреть оружие",
+ "key.tacarms.aimmode": "Прицел: удерживать/переключать",
+ "key.categories.tacarms": "Тактическое оружие",
+ "itemGroup.tacarms": "Тактическое оружие",
+ "msg.tacarms.hold": "Прицел: удерживать",
+ "msg.tacarms.toggle": "Прицел: переключать"
+}

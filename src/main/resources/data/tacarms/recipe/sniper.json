@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": [" G ", "III", "  P"], "key": {"I": {"item": "minecraft:iron_ingot"}, "G": {"item": "minecraft:glass_pane"}, "P": {"item": "minecraft:spruce_planks"}}, "result": {"id": "tacarms:sniper", "count": 1}}
